@@ -32,3 +32,9 @@ robocopy `
     "C:\LocalSqlBackup\Accounting_live\Logs" `
     "\\TREASURERS_PC\LocalSqlBackup\Accounting_live\Logs" `
     *.trn /XO /R:3 /W:5
+
+# Copy to wc_server3
+robocopy `
+    "C:\LocalSqlBackup\Accounting_live\Logs" `
+    "\\WC_SERVER3\LocalSqlBackup\Accounting_live\Logs" `
+    *.trn /XO /R:3 /W:5

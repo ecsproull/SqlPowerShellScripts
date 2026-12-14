@@ -1,6 +1,9 @@
 <#
 .SYNOPSIS
-  Runs the account 47 credit query against Accounting_live and emails a one-line result via SendGrid.
+  Runs the account 47 (pinic) credit query against Accounting_live and emails a one-line result via SendGrid.
+  Runs the account 44 (Christmas Party) credit query against Accounting_live and emails a one-line result via SendGrid.
+
+  Set title for event also and change the entry fee so the math comes out correct.
 
 .NOTES
   Reads the SendGrid API key from the 'SendGrid' environment variable.
@@ -15,13 +18,15 @@ $From        = 'classes@scwwoodshop.com'   # must be on your SendGrid-authentica
 $To          = @(
     'ecsproull765@gmail.com'
     'SCWWoodshopguy@gmail.com'
+    'kruzon2013@gmail.com'
+    'paul@thatonehouse.com'
 )
-$Subject     = 'Picnic Attendance Report'
+$Subject     = 'Christmas Party Attendance Report'
 
 $Query = @'
-SELECT SUM(credit_amount) / 5
+SELECT SUM(credit_amount) / 20
   FROM [Accounting_live].[ledger].[ledger_entries]
-  WHERE account_id = 47
+  WHERE account_id = 44
 '@
 
 # ---- Query ------------------------------------------------------------------

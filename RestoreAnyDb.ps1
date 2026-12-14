@@ -6,11 +6,11 @@ param(
 $ErrorActionPreference = "Stop"
 
 $server = ".\SQLEXPRESS"
-$db     = "WoodClub"
-$dbSource = "WoodClub"
+$db     = "Accounting_test"
+$dbSource = "Accounting_live"
 
-$sourceFullFolder = "\\WC_SERVER\LocalSqlBackup\$dbSource\Full"
-$sourceLogFolder  = "\\WC_SERVER\LocalSqlBackup\$dbSource\Logs"
+$sourceFullFolder = "D:\LocalSqlBackup\$dbSource\Full"
+$sourceLogFolder  = "D:\LocalSqlBackup\$dbSource\Logs"
 
 $localFullFolder = "C:\LocalSqlBackup\$dbSource\Full"
 $localLogFolder  = "C:\LocalSqlBackup\$dbSource\Logs"

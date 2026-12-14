@@ -32,3 +32,9 @@ robocopy `
     "C:\LocalSqlBackup\WoodClub\Logs" `
     "\\TREASURERS_PC\LocalSqlBackup\WoodClub\Logs" `
     *.trn /XO /R:3 /W:5
+
+# Copy to wc_server3
+robocopy `
+    "C:\LocalSqlBackup\WoodClub\Logs" `
+    "\\WC_SERVER3\LocalSqlBackup\WoodClub\Logs" `
+    *.trn /XO /R:3 /W:5

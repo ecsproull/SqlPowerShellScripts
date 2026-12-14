@@ -5,8 +5,8 @@ param(
 
 $server = ".\SQLEXPRESS"
 
-$fullFolder = "\\wc_server\LocalSqlBackup\Accounting_live\Full"
-$logFolder  = "\\wc_server\LocalSqlBackup\Accounting_live\Logs"
+$fullFolder = "D:\LocalSqlBackup\Accounting_live\Full"
+$logFolder  = "D:\LocalSqlBackup\Accounting_live\Logs"
 
 $db = "Accounting_test"
 
